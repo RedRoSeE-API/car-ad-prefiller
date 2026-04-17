@@ -1,0 +1,18 @@
+# Python
+be/.venv/
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Output data
+be/car_images/
+be/step*.txt
+
+# Secrets / session
+.env
+
+# IDE
+.vscode/
+.idea/

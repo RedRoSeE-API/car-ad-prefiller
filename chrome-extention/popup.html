@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Encar → Mobile.bg</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h2>Encar → Mobile.bg</h2>
+
+  <!-- Scrape section -->
+  <section id="scrape-section">
+    <h3>Step 1 — Scrape</h3>
+    <label for="car-id">Car ID</label>
+    <input id="car-id" type="text" placeholder="41731248" />
+    <label for="output-folder">Output folder</label>
+    <input id="output-folder" type="text" placeholder="car_images" value="car_images" />
+    <button id="scrape-btn">Scrape</button>
+  </section>
+
+  <!-- Post section -->
+  <section id="post-section">
+    <h3>Step 2 — Post</h3>
+    <label for="post-folder">Car folder</label>
+    <input id="post-folder" type="text" placeholder="car_images/41731248" />
+    <label for="price">Price (EUR)</label>
+    <input id="price" type="number" placeholder="optional" />
+    <button id="post-btn" disabled>Post</button>
+  </section>
+
+  <!-- Controls -->
+  <div id="controls">
+    <span id="status-badge" class="badge idle">idle</span>
+    <button id="continue-btn" class="hidden">Continue ▶</button>
+  </div>
+
+  <!-- Log -->
+  <div id="log"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
