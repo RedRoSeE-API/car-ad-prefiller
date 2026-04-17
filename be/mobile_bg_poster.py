@@ -28,7 +28,7 @@ from playwright.async_api import async_playwright, TimeoutError as PlaywrightTim
 BROWSER_PROFILE_DIR = Path.home() / ".mobilebg_session"
 MOBILE_BG_URL = "https://www.mobile.bg/pcgi/mobile.cgi?pubtype=1&act=1"
 HEADLESS = False  # Set True to run without a visible browser
-PHONE_NUMBER = "0887580371"  # Your Mobile.bg account phone number, e.g. "0887123456"
+PHONE_NUMBER = "0888888888"  # Your Mobile.bg account phone number, e.g. "0887123456"
 CITY = "гр. София"           # City where the car is located, e.g. "гр. Варна" or "гр. София"
 SALE_TYPE = "1"     # "1"=Частна продажба | "2"=Цена с ДДС | "3"=Цена без ДДС
 
